@@ -1,0 +1,8 @@
+# Place self-hosted property videos here.
+# - hero.mp4 + hero.webm (full residence walkthrough)
+# - exterior.mp4
+# - interior.mp4
+# - lifestyle.mp4
+#
+# All videos should be H.264 / VP9, max 1080p for web playback.
+# Update src/data/properties.ts with the file paths once uploaded.
